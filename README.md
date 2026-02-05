@@ -4,10 +4,13 @@
 Aspiring Data Analyst and Data Scientist with strong skills in Python, SQL, Excel, Power BI, Tableau, Machine Learning, Deep learning, R, and SAS. I am passionate about analyzing data and creating meaningful insights for business decisions.
 
 ## 🛠️ Skills
-- Programming: Python, R, SAS , C
-- Data Analysis: Excel, SQL
-- Visualization: Power BI, Tableau
-- Tools: GitHub, Jupyter Notebook, MS Excel
+- Languages: Python, R, SQL, SAS, C
+- Libraries: NumPy, Pandas, Matplotlib, Seaborn, scikit-learn, TensorFlow, Keras, NLTK
+- Business Intelligence Tools: Power BI, Tableau
+- Data Cleaning & Preprocessing
+- Tools: MS Excel, Jupyter Notebook, Git/GitHub
+- Other: Machine Learning, Deep Learning, Artificial Intelligence, Natural Language Processing, Prompt Engineering,
+Exploratory Data Analysis, Study Data Tabulation Model
 
 ## 📂 Projects
 ✔ Amazon Sales Analysis  
